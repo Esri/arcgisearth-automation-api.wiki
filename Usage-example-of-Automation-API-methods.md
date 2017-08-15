@@ -1,0 +1,1 @@
+Usage example of Automation API methods
