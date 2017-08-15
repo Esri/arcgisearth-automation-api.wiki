@@ -5,7 +5,11 @@ This repository contains samples and necessary information for using ArcGIS Eart
 ## Documentation
 [API reference](http://doc.arcgis.com/en/arcgis-earth/automation-api/wcfnamedpipeipc.htm)
 
-## Samples
-[Connect with ArcGIS Earth](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Connect-with-ArcGIS-Earth)
+## Samples & Instructions
+1. [Connect with ArcGIS Earth](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Connect-with-ArcGIS-Earth)
+
+2. [Usage of API methods]
+
+3. [View synchronization]
 
 ## Guide: contribute samples
