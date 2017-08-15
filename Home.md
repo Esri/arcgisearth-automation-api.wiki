@@ -8,7 +8,7 @@ This repository contains samples and necessary information for using ArcGIS Eart
 ## Samples & Instructions
 1. [Connect with ArcGIS Earth](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Connect-with-ArcGIS-Earth)
 
-2. [Usage example of the methods](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Usage-example-of-Automation-API-1.0-methods)
+2. [Usage example of the methods](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Usage-example-of-Automation-API-methods)
 
 3. [View synchronization](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/View-synchronization-sample)
 
