@@ -1,0 +1,1 @@
+Usage instructions of the Automation API 1.0 methods
