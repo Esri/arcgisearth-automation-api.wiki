@@ -1,1 +1,1 @@
-# Set up the Automation API to connect with ArcGIS Earth
+### Set up the Automation API to connect with ArcGIS Earth
