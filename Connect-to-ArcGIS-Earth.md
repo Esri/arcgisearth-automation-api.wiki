@@ -4,7 +4,7 @@ To work with Automation API, you need a specific endpoint address for sending re
 
 2. Add references to your program.
 
-3. Call to connect to ArcGIS Earth.
+3. Call to [connect](https://github.com/ArcGIS/arcgisearth-automation-api/blob/master/EarthAPITestClient/EarthAPIUtils/EarthNamedpipeAPIUtils.cs#L239) to ArcGIS Earth.
 
 
 For more details please refer to [sample](https://github.com/ArcGIS/arcgisearth-automation-api/tree/master/EarthAPITestClient).
