@@ -13,3 +13,4 @@ This repository contains samples that demonstrate the key functionalities, and n
 3. [View synchronization](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/View-synchronization-sample)
 
 ## Guide: contribute samples
+1. 
