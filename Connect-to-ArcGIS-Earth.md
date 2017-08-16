@@ -1,5 +1,3 @@
-## Connect to ArcGIS Earth
-
 To work with Automation API, you need a specific endpoint address for sending requests. The endpoint address for ArcGIS Earth Automation API is defined as net.tcp//localhost/arcgisearth.
 
 1. Add [ArcGIS Earth Automation API contract file](https://github.com/ArcGIS/arcgisearth-automation-api/blob/master/EarthAPITestClient/EarthAPIUtils/IEarthNamedpipeService.cs) to your program. The contract file contains definitions of APIs, exceptions, and callback functions.
