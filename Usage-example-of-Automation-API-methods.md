@@ -1,5 +1,3 @@
-## Usage example of Automation API methods
-
 This  Sample demonstrates how to use various features of the Automation API.
 
 In the EarthAPITestClient file, you can find: 
