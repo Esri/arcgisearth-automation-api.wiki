@@ -1,3 +1,3 @@
 ## Usage example of Automation API methods
 
-More details please refer to the [sample](https://github.com/ArcGIS/arcgisearth-automation-api/tree/master/EarthAPITestClient)
+For more details please refer to [sample](https://github.com/ArcGIS/arcgisearth-automation-api/tree/master/EarthAPITestClient)
