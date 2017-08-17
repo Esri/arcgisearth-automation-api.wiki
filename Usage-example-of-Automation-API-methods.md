@@ -1,4 +1,4 @@
-This  Sample demonstrates how to use various features of the Automation API.
+This sample demonstrates how to use various features of the Automation API.
 
 In the EarthAPITestClient file, you can find: 
 
