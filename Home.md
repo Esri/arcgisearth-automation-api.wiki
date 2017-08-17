@@ -6,7 +6,7 @@ This repository contains samples that demonstrate the key functionalities, and n
 [API reference](http://doc.arcgis.com/en/arcgis-earth/automation-api/wcfnamedpipeipc.htm)
 
 ## Samples
-1. [Connect with ArcGIS Earth](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Connect-with-ArcGIS-Earth)
+1. [Connect to ArcGIS Earth](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Connect-to-ArcGIS-Earth)
 
 2. [Usage example of the methods](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Usage-example-of-Automation-API-methods)
 
