@@ -19,24 +19,9 @@ If you wish to contribute to this website, please fork it on GitHub, clone it to
 
 Compile to run and test the samples before you submit it. After testing, you can commit the changes and push your branch, and submit a pull request. ArcGIS Earth team will process your pull request accordingly. 
 
-Please ensure all your source files have triple slash comments and you have added the copyright header. 
+Please ensure all source files have comments and you have added the copyright header. See [guidelines for contributing](https://github.com/esri/contributing).
 
-C#:
-
-    //   Copyright 2017 Esri
-    //   Licensed under the Apache License, Version 2.0 (the "License");
-    //   you may not use this file except in compliance with the License.
-    //   You may obtain a copy of the License at
-
-    //       http://www.apache.org/licenses/LICENSE-2.0
-
-    //   Unless required by applicable law or agreed to in writing, software
-    //   distributed under the License is distributed on an "AS IS" BASIS,
-    //   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-    //   See the License for the specific language governing permissions and
-    //   limitations under the License. 
-
-Add comments for your samples including at least below information:
+If appropriate, please also add comments for your samples including at least below information:
  
     Contributor:   Your username or organization name.
     Sample:        A short description of the sample.
