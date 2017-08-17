@@ -4,6 +4,11 @@ To work with Automation API, you need a specific endpoint address for sending re
 
 2. Add references to your program.
 
+       System.Drawing
+       System.Runtime.Serialization
+       System.ServiceModel
+
+
 3. Call to [connect](https://github.com/ArcGIS/arcgisearth-automation-api/blob/master/EarthAPITestClient/EarthAPIUtils/EarthNamedpipeAPIUtils.cs#L239) to ArcGIS Earth.
 
 
