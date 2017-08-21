@@ -1,4 +1,4 @@
-The [sample](https://github.com/ArcGIS/arcgisearth-automation-api/tree/master/EarthAPITestClient) demonstrates how to use various features of the Automation API.
+The [sample](https://github.com/ArcGIS/arcgisearth-automation-api/tree/master/EarthAPITestClient) demonstrates how to use various features of the Automation API 1.0.
 
 In the EarthAPITestClient file, you will find: 
 
