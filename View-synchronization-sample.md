@@ -1,3 +1,1 @@
-The sample demonstrates how to use the Automation API to build an ArcGIS Pro 2.0 add-in and how to synchronize the ArcGIS Pro view with ArcGIS Earth.
-
-For more details please refer to [sample](https://github.com/ArcGIS/arcgisearth-automation-api/tree/master/ToArcGISEarth).
+The [sample](https://github.com/ArcGIS/arcgisearth-automation-api/tree/master/ToArcGISEarth) demonstrates how to use the Automation API to build an add-in for ArcGIS Pro 2.0 and how to synchronize scene views between ArcGIS Pro and ArcGIS Earth.
