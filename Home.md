@@ -21,7 +21,7 @@ Compile to run and test the samples before you submit it. After testing, you can
 
 Please ensure all source files have comments and you have added the copyright header. See [guidelines for contributing](https://github.com/esri/contributing).
 
-If appropriate, please also add comments for your sample including at least below information:
+If appropriate, please also add information for your sample at least including:
  
     Contributor:   Your username or organization name.
     Sample:        A short description of the sample.
