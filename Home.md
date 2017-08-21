@@ -1,4 +1,4 @@
-Welcome to the ArcGIS Earth Automation API wiki!
+Welcome to the ArcGIS Earth Automation API Wiki!
 
 This repository contains samples that demonstrate the key functionalities of ArcGIS Earth Automation API, and necessary guide to use this repository. 
 
@@ -8,9 +8,9 @@ This repository contains samples that demonstrate the key functionalities of Arc
 ## Samples
 1. [Connect to ArcGIS Earth](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Connect-to-ArcGIS-Earth)
 
-2. [Usage example of the methods](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Usage-example-of-Automation-API-methods)
+2. [Usage example of the Automation API](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Usage-example-of-the-Automation-API)
 
-3. [View synchronization](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/View-synchronization-sample)
+3. [View synchronization](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/View-synchronization)
 
 ## Guide: contribute samples
 You are welcome to submit samples and contribute to this repository. It is recommended to have some background on Git and GitHub. Should you have any questions, please feel free to contact our development team at `ArcGISEarth_BJ@esri.com`
@@ -21,7 +21,7 @@ Compile to run and test the samples before you submit it. After testing, you can
 
 Please ensure all source files have comments and you have added the copyright header. See [guidelines for contributing](https://github.com/esri/contributing).
 
-If appropriate, please also add comments for your samples including at least below information:
+If appropriate, please also add comments for your sample including at least below information:
  
     Contributor:   Your username or organization name.
     Sample:        A short description of the sample.
