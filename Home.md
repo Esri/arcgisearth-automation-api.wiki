@@ -6,11 +6,11 @@ This repository contains samples that demonstrate the key functionalities of Arc
 [API reference online](http://doc.arcgis.com/en/arcgis-earth/automation-api/wcfnamedpipeipc.htm)
 
 ## Samples
-1. [Connect to ArcGIS Earth](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Connect-to-ArcGIS-Earth)
+1. [Connect to ArcGIS Earth](../../wiki/Connect-to-ArcGIS-Earth)
 
-2. [Usage example of the Automation API](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/Usage-example-of-the-Automation-API)
+2. [Usage example of the Automation API](../../wiki/Usage-example-of-the-Automation-API)
 
-3. [View synchronization](https://github.com/ArcGIS/arcgisearth-automation-api/wiki/View-synchronization)
+3. [View synchronization](../../wiki/View-synchronization)
 
 ## Guide: contribute samples
 You are welcome to submit samples and contribute to this repository. It is recommended to have some background on Git and GitHub. Should you have any questions, please feel free to contact our development team at `ArcGISEarth_BJ@esri.com`
