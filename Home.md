@@ -3,7 +3,7 @@ Welcome to the ArcGIS Earth Automation API Wiki!
 This repository contains samples that demonstrate the key functionalities of ArcGIS Earth Automation API, and necessary guide to use this repository. 
 
 ## Documentation
-[API reference online](http://doc.arcgis.com/en/arcgis-earth/automation-api/wcfnamedpipeipc.htm)
+[API reference online](http://doc.arcgis.com/en/arcgis-earth/automation-api/wcfnamedpipeipc-namespace.htm)
 
 ## Samples
 1. [Connect to ArcGIS Earth](https://github.com/Esri/arcgisearth-automation-api/wiki/Connect-to-ArcGIS-Earth)
