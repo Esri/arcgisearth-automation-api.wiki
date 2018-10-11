@@ -1,1 +1,3 @@
-The [sample](https://github.com/Esri/arcgisearth-automation-api/tree/master/ToArcGISEarth) demonstrates how to build an add-in for ArcGIS Pro 2.0 in order to synchronize scene views between ArcGIS Pro and ArcGIS Earth via the Automation API.
+ArcGIS Earth Automation API allows you to control and communication withArcGIS Earth from another .NET-supported application. This add-in [example](https://github.com/Esri/arcgisearth-automation-api/tree/master/src/ArcGISProToArcGISEarth) is built with ArcGIS Pro SDK for .NET. It uses the latest Automation API capabilities and demonstrates how to communicate with ArcGIS Earth via the Automation API in ArcGIS Pro 2.2.
+
+To try the sample, you can directly download the add-in example and install to ArcGIS Pro 2.2. 
