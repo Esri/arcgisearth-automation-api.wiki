@@ -2,6 +2,8 @@
 ArcGIS Earth Automation API allows you to control and communication withArcGIS Earth from another .NET-supported application. This [add-in example](https://github.com/Esri/arcgisearth-automation-api/tree/master/src/ArcGISProToArcGISEarth) is built with ArcGIS Pro SDK for .NET. It uses the latest Automation API capabilities and demonstrates how to communicate with ArcGIS Earth via the Automation API in ArcGIS Pro 2.2.
 
 ### Use
+Build and compile the add-in using source codes provided. Modify codes where necessary in your own program.
+
 To try the sample, you can directly download the add-in example and install to ArcGIS Pro 2.2. Extract the downloaded zip file to a convenient location on your machine:
 
 [ToArcGISEarth.zip](https://github.com/Esri/arcgisearth-automation-api/files/2469719/ToArcGISEarth.zip)
