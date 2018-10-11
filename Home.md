@@ -22,6 +22,5 @@ If appropriate, please also add information for your sample at least including:
  
     Contributor:   Your username or organization name.
     Sample:        A short description of the sample.
-    Date:          08/22/2017
-    ArcGIS Earth:  V1.6
-    API version:   1.0
+    Date:          10/11/2018
+    ArcGIS Earth:  V1.8
