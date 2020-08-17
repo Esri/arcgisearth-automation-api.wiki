@@ -5,7 +5,7 @@
 
 # Code Sample
 
-Now, please forget the complicated and cumbersome code of NamedPipe. In the new RESTful code, you only need the following simple commands to achieve the previously desired functions
+Now, please forget the complicated and cumbersome code of NamedPipe. In the new RESTful code, you only need the following simple code to achieve the previously desired functions
 
 **Get Camera**
 ``` csharp
