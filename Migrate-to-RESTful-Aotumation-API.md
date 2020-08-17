@@ -30,7 +30,7 @@ private async Task<string> SetCamera(string inputJsonStr)
     //  API url
     string cameraRequestUrl = "http://localhost:8000/arcgisearth/Camera";    
     //  Convert string request content to HttpContent
-    byte[] data = Encoding.UTF8.GetBytes(json);
+    byte[] data = Encoding.UTF8.GetBytes(inputJsonStr);
     var byteArrayContent = new ByteArrayContent(data);
     byteArrayContent.Headers.Add("Content-Type", "application/json");        
     //  Send request and get response 
@@ -50,7 +50,7 @@ private async Task<string> AddLayer(string inputJsonStr)
     //  API url
     string layerRequestUrl = "http://localhost:8000/arcgisearth/Layer";        
      //  Convert string request content to HttpContent
-    byte[] data = Encoding.UTF8.GetBytes(json);
+    byte[] data = Encoding.UTF8.GetBytes(inputJsonStr);
     var byteArrayContent = new ByteArrayContent(data);
     byteArrayContent.Headers.Add("Content-Type", "application/json");  
     //  Send request and get response 
