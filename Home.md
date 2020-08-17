@@ -4,6 +4,7 @@ This repository contains samples that demonstrate the key functionalities of Arc
 
 ## Documentation
 [API reference online](http://doc.arcgis.com/en/arcgis-earth/automation-api/wcfnamedpipeipc-namespace.htm)
+[Migrate to RESTful Aotumation API](https://github.com/Esri/arcgisearth-automation-api/wiki/Migrate-to-RESTful-Aotumation-API)
 
 ## Samples
 1. [Automation API examples](https://github.com/Esri/arcgisearth-automation-api/wiki/Automation-API-examples)
