@@ -3,16 +3,16 @@ Welcome to the ArcGIS Earth Automation API Wiki!
 This repository contains samples that demonstrate the key functionalities of ArcGIS Earth Automation API, and necessary guide to use this repository. 
 
 ## Documentation
-[API reference online](http://doc.arcgis.com/en/arcgis-earth/automation-api/wcfnamedpipeipc-namespace.htm)
+[ArcGIS Earth Automation API reference](https://doc.arcgis.com/en/arcgis-earth/automation-api/get-started.htm)
 
-[Migrate to RESTful Aotumation API](https://github.com/Esri/arcgisearth-automation-api/wiki/Migrate-to-RESTful-Aotumation-API)
+[Migrate to RESTful Automation API](https://github.com/Esri/arcgisearth-automation-api/wiki/Migrate-to-RESTful-Automation-API)
 
 ## Samples
 1. [Automation API examples](https://github.com/Esri/arcgisearth-automation-api/wiki/Automation-API-examples)
 2. [ArcGIS Pro add-in: ToArcGISEarth](https://github.com/Esri/arcgisearth-automation-api/wiki/ToArcGISEarth)
 
 ## Guide: contribute samples
-You are welcome to submit samples and contribute to this repository. It is recommended to have some background on Git and GitHub. Should you have any questions, please feel free to contact our development team at `ArcGISEarth_BJ@esri.com`
+You are welcome to submit samples and contribute to this repository. It is recommended to have some background on Git and GitHub. Should you have any questions, please feel free to create an issue.
 
 If you wish to contribute to this website, please fork it on GitHub, clone it to your local machine, and create a branch for it. Recommended branch name is `<org-name>/<sample-name>`.
 
