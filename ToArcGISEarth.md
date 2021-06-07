@@ -10,5 +10,6 @@ To try the sample, you can directly download the add-in example and install it t
 1. Unzip the ToArcGISEarth.zip file and double-click ToArcGISEarth.esriAddinX to install.
 2. Start ArcGIS Pro 2.5 or later versions. The add-in appears on the Add-in tab if it’s installed successfully.
 3. Start ArcGIS Earth and make sure Automation API is configured as enabled. See [Using ArcGIS Earth Automation API](http://doc.arcgis.com/en/arcgis-earth/automation-api/use-api.htm) for details.
-4. Select sync functions by clicking the Synchronization button on the ArcGIS Pro Add-In tab.
-5. Enjoy the tool!
+4. Make sure a global scene viewing mode is open in ArcGIS Pro.
+5. Select sync functions by clicking the Synchronization button on the ArcGIS Pro Add-In tab.
+6. Enjoy the tool!
