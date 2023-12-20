@@ -4,7 +4,7 @@ ArcGIS Earth Automation API allows you to control and communicate with ArcGIS Ea
 ### Usage
 Build and run the add-in using [source codes](https://github.com/Esri/arcgisearth-automation-api/tree/master/src/ArcGISProToArcGISEarth) provided. Modify codes where necessary in your own program.
 
-To try the sample, you can directly download the add-in example and install it to ArcGIS Pro 3.0 or later versions. Extract the downloaded zip file to a convenient location on your machine: [ToArcGISEarth.zip](https://github.com/Esri/arcgisearth-automation-api/files/5303760/ToArcGISEarth.zip)
+To try the sample, you can directly download the add-in example and install it to ArcGIS Pro 3.0 or later versions. Extract the downloaded zip file to a convenient location on your machine: [ArcGISProToArcGISEarth.zip](https://github.com/Esri/arcgisearth-automation-api/files/13723731/ArcGISProToArcGISEarth.zip)
 
 
 1. Unzip the ArcGISProToArcGISEarth.zip file and double-click ArcGISProToArcGISEarth.esriAddinX to install.
